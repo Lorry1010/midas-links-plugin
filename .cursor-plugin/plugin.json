@@ -1,0 +1,14 @@
+{
+  "name": "midas-links",
+  "displayName": "Midas Links",
+  "version": "1.0.0",
+  "description": "Operate your Midas Links domains, social bio links, automatic Fanvue tracking, revenue analytics, and 1-click burn swaps directly from chat via OAuth 2.1.",
+  "author": {
+    "name": "Midas Links",
+    "url": "https://links.midascreator.com"
+  },
+  "homepage": "https://links.midascreator.com",
+  "logo": "assets/logo.png",
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/"
+}

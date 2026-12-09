@@ -1,0 +1,18 @@
+{
+  "name": "midas-links",
+  "displayName": "Midas Links",
+  "version": "1.0.0",
+  "description": "Operate your Midas Links domains, social bio links, automatic Fanvue tracking, revenue analytics, and 1-click burn swaps directly from chat via OAuth 2.1.",
+  "logo": "assets/logo.png",
+  "homepage": "https://links.midascreator.com",
+  "repository": "https://github.com/Lorry1010/midas-links-plugin",
+  "author": {
+    "name": "Midas Links",
+    "url": "https://links.midascreator.com"
+  },
+  "suggestedPrompts": [
+    "Show my workspace status, active domains, and which social account drove the most Fanvue net revenue in the last 7 days.",
+    "Suggest 5 clean .com domains for my creator, get a live price quote for the best one, and wait for my OK before buying.",
+    "Preview swapping a burned domain onto my reserve domain and list all social bios that need updating."
+  ]
+}

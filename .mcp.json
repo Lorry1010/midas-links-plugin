@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "midas-links": {
+      "type": "http",
+      "url": "https://links.midascreator.com/mcp"
+    }
+  }
+}

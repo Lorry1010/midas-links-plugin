@@ -1,0 +1,17 @@
+{
+  "name": "midas-links",
+  "version": "1.0.0",
+  "description": "Official Midas Links plugin bundling the live OAuth 2.1 MCP connection and operator, domains-and-burn, and revenue-and-scale skills.",
+  "author": {
+    "name": "Midas Links",
+    "url": "https://links.midascreator.com"
+  },
+  "homepage": "https://links.midascreator.com",
+  "repository": "https://github.com/Lorry1010/midas-links-plugin",
+  "mcpServers": "./.mcp.json",
+  "skills": [
+    "./skills/midas-links-operator/",
+    "./skills/midas-links-domains-and-burn/",
+    "./skills/midas-links-revenue-and-scale/"
+  ]
+}

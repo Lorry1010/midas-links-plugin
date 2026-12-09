@@ -1,0 +1,13 @@
+{
+  "name": "midas-links",
+  "owner": {
+    "name": "Midas Links"
+  },
+  "plugins": [
+    {
+      "name": "midas-links",
+      "source": "./",
+      "description": "Midas Links OAuth 2.1 MCP connection and 3 operator playbooks for domains, bio links, Fanvue tracking, and burn swaps."
+    }
+  ]
+}
